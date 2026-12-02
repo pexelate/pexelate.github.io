@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Pexelate</title>
+        <link rel="icon" type="image/png" href="images/favicon.png">
+        <link rel="stylesheet" href="css/colorpicker.min.css" />
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body>
+        <div class="container">
+            <div id="grid-container"></div>
+            <div class="panel">
+                <div class="flex-column">
+                    <div class="flex-row">
+                        <div class="tools">
+                            Tools
+                        </div>
+                    </div>
+                    <div class="flex-row">
+                        <div id="color-picker"></div>
+                        <button id="dropper-btn" class="btn-icon">
+                            <img src="images/icons/dropper.png" height="16" width="16" title="Dropper">
+                        </button>
+                        <button id="eraser-btn" class="btn-icon">
+                            <img src="images/icons/eraser.png" width="16" height="16" title="Eraser">
+                        </button>
+                        <button id="clear-btn" class="btn-text">Clear</button>
+                    </div>
+                    <div class="flex-row">
+                        <div id="palette">
+                            <button class="swatch" style="background-color:#ccc"></button>
+                            <button class="swatch" style="background-color:#ddd"></button>
+                            <button class="swatch" style="background-color:#eee"></button>
+                            <button class="swatch" style="background-color:#fff"></button>
+                            <button class="swatch" style="background-color:#000"></button>
+                        </div>
+                    </div>
+                    <div class="flex-row">
+                        <button id="transparent" class="btn-icon active">
+                            <img src="images/icons/whitebg.png" height="16" width="16" title="Transparent">
+                        </button>
+                        <button id="toggle-borders" class="btn-icon active">
+                            <img src="images/icons/grid.png" width="16" height="16" title="Grid">
+                        </button>
+                    </div>
+                    <div class="flex-row">
+                        <select id="export-scale" class="select-tool">
+                            <option value="1">16 x 16</option>
+                            <option value="2">32 x 32</option>
+                            <option value="3">48 x 48</option>
+                        </select>
+                        <button id="export-png" class="btn-text">Export</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <script src="js/picker.min.js"></script>
+        <script src="js/script.js"></script>
+    </body>
+</html>

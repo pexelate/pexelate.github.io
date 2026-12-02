@@ -1,0 +1,135 @@
+body {
+    text-align: center;
+    margin: 2rem;
+}
+h1 {
+  color: #9999cc;
+  font-family: Georgia;
+}
+.flex-column {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.flex-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 5px;
+}
+.container {
+  position: relative;
+  width: 100%;
+}
+#grid-container {
+    display: inline-grid;
+    width: 320px;
+    height: 320px;
+    margin: 20px auto 0;
+    box-sizing: border-box;
+    user-select: none;
+    cursor: pointer;
+}
+#grid-container {
+  background-color: #fff;
+  background-image:
+    repeating-conic-gradient(
+      #ccc 0% 25%, 
+      #999 0% 50%
+    );
+  background-size: 40px 40px;
+}
+.cell {
+    width: 20px;
+    height: 20px;
+    border: 1px solid #eee;
+    background-color: transparent;
+    box-sizing: border-box;
+}
+.panel {
+  position: absolute;
+  top: 20px;
+  left: calc(50% + 165px);
+  width: 180px;
+  height: 320px;
+  padding: 10px;
+  background-color:		#fafafa;
+  border-top-right-radius: 10px;
+  border-bottom-right-radius: 10px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  box-sizing: border-box;
+}
+.tools {
+  color: #333;
+  font-size: 16px;
+  font-weight: 500;
+  font-family: 'Segoe UI';
+  margin: 0 auto;
+  padding-bottom: 8px;
+}
+.select-tool {
+  width: 100px;
+  height: 30px;
+  text-align: center;
+}
+.btn-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 30px;
+  height: 30px;
+  background-color: #e0e0e0;
+  border: 1px solid #ccc;
+  border-radius: 2px;
+  cursor: pointer;
+}
+.btn-icon.active {
+    background-color: #9999cc;
+}
+.btn-icon:hover {
+  background-color: #9999cc;
+}
+.btn-text {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100px;
+  height: 30px;
+  font-size: 13px;
+  font-family: 'Segoe UI';
+  font-weight: 450;
+  padding: 7px;
+  background-color: #e0e0e0;
+  border: 1px solid #ccc;
+  border-radius: 2px;
+  cursor: pointer;
+}
+.btn-text.active {
+    background-color: #9999cc;
+}
+.btn-text:hover {
+  background-color: #9999cc;
+}
+.pcr-button {
+  height: 30px !important;
+  width: 30px !important; 
+  border: 1px solid #ccc !important;
+}
+#palette {
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+}
+.swatch {
+  width: 28px;
+  height: 28px;
+  border: 1px solid #ccc;
+  cursor: pointer;
+}
+.swatch.active {
+  box-shadow: 0 0 0 1px #333;
+  border-radius: 2px;
+}
+
+
+
