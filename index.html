@@ -55,6 +55,22 @@
                 </div>
             </div>
         </div>
+
+        <div class="flex-form">
+            <h1>Feedback</h1>
+            <h2>
+                Got feedback, ideas, or comments? Drop your suggestions in the form below. Also, feel free to send any screenshots or PNGs to 8bit.pexelate@gmail.com
+            </h2>
+
+            <form action="https://api.web3forms.com/submit" method="POST">
+                <input type="hidden" name="access_key" value="48afe7e4-a139-48d3-8f20-90d8029c9f49">
+                <input type="text" name="name" id="name" placeholder="Name" required>
+                <input type="email" name="email" id="email" placeholder="Email" required>
+                <textarea name="message" id="message" placeholder="Type message here" required></textarea>
+                <button class="submit" type="submit">Submit</button>
+            </form>
+        </div>
+
         <script src="js/picker.min.js"></script>
         <script src="js/script.js"></script>
     </body>
